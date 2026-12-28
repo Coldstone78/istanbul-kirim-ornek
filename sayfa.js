@@ -1,5 +1,5 @@
 {
-const $ = s => document.querySelector(s), sakin = matchMedia('(prefers-reduced-motion: reduce)').matches || location.hash === '#hazir';
+const $ = s => document.querySelector(s), sakin = location.hash === '#hazir'; // Windows'ta animasyonlar kapalı olsa da nakış açar: sitenin asıl içeriği bu. #hazir = hareketsiz hali
 
 /* Haberler: derneğin YouTube kanalındaki kayıtlar, yayın tarihleriyle */
 const H = [
